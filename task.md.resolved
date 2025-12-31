@@ -1,0 +1,8 @@
+- [x] **Phase 1: Setup & Persona Definition**
+    - [x] Define System Prompt with Persona
+    - [x] Setup Python Environment
+- [x] **Phase 2: Core Logic Implementation**
+    - [x] Implement Bargaining Loop (Design Flow)
+    - [x] Add "Walk Away" Logic (Implemented in Strategy)
+- [x] **Phase 3: Integration & Testing**
+    - [x] Test with scenarios

@@ -1,0 +1,17 @@
+# Implementation Plan: Indian Bargaining Agent
+
+## Overview
+Building an AI agent with a specific "Indian Middle-Class Buyer" persona.
+
+## Core Requirements
+- **Language**: Hinglish (Hindi + English mix)
+- **Tone**: Polite, Friendly, but Firm
+- **Style**: Indian local market bargaining
+- **Strategy**: 
+    - Use logic (price comparison, product flaws)
+    - Use emotion (relationship building, "bhaisaab")
+    - Willingness to walk away if the price isn't right
+
+## Architecture
+- **Language Model**: We will likely use an LLM to handle the nuance of Hinglish and cultural context.
+- **State Machine**: To track the negotiation stage (Opening, Middle, Closing, Walk Away).
